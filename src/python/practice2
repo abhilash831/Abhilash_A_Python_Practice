@@ -1,0 +1,9 @@
+# num1,num2=input().split()
+# print(num1+num2)
+# a ='a'
+# print(float(a))
+
+# print(1 and 3 and 5)
+
+c=5
+print(c++)
