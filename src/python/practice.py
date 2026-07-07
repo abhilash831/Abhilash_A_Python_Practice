@@ -430,10 +430,17 @@
 #             print(employee,":",names)
 
 
-#.update(other_dictionary)
-profile = {"name": "Bob", "status": "Active"}
-new_data = {"name": "Inactive", "location": "Texas"}
+# #.update(other_dictionary)
+# profile = {"name": "Bob", "status": "Active"}
+# new_data = {"name": "Inactive", "location": "Texas"}
 
-profile.update(new_data)
-print(profile)  
-# Output: {'name': 'Bob', 'status': 'Inactive', 'location': 'Texas'}
+# profile.update(new_data)
+# print(profile)  
+# # Output: {'name': 'Bob', 'status': 'Inactive', 'location': 'Texas'}
+
+age=int(input("Enter you age"))
+try:
+    if age<18:
+        raise ValueError
+except ValueError:
+    print("Under age can't vote")
