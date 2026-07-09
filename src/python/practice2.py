@@ -61,6 +61,6 @@
 # else:
 #     print(f"I am {age} years old and eligible to vote")
 
-age=int(input("Enter your age:"))
-if age <18:
-    raise ValueError("Age should not be less then 18")
+# age=int(input("Enter your age:"))
+# if age <18:
+#     raise ValueError("Age should not be less then 18")
